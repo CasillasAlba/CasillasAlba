@@ -1,8 +1,8 @@
-<img src="assets/banner.svg" alt="Alba Casillas, Project Manager and Computer Engineer" width="100%">
+<img src="assets/banner.svg" alt="Alba Casillas, Project / Product Manager and Computer Engineer" width="100%">
 
-I'm a Project Manager with a Computer Engineering degree (AI specialization) and an MBA. I lead software development teams, and in my own time I build projects to keep learning. I'm most interested in **AI**, **business intelligence** and **project & product management**.
+I'm a Project / Product Manager with a Computer Engineering degree (AI specialization) and an MBA. I lead software development teams, and in my own time I build projects to keep learning. I'm most interested in **AI**, **business intelligence** and **project & product management**.
 
-<a href="https://www.linkedin.com/in/alba-casillas-rodr%C3%ADguez-1581011bb/"><img src="assets/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="mailto:albacasillasr@gmail.com"><img src="assets/email.svg" alt="Email" height="28"></a>
+<a href="https://www.linkedin.com/in/alba-casillas-rodriguez/"><img src="assets/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="mailto:albacasillasr@gmail.com"><img src="assets/email.svg" alt="Email" height="28"></a>
 
 **Tech stack**
 
