@@ -1,26 +1,18 @@
-### Hi there 👋
+<img src="assets/banner.svg" alt="Alba Casillas, Project Manager and Computer Engineer" width="100%">
 
-Contact me on:  <a href="https://www.linkedin.com/in/alba-casillas-rodr%C3%ADguez-1581011bb/"><img height="30" src="https://user-images.githubusercontent.com/47610906/102833312-0d0bf980-43f1-11eb-889e-f1170f5f6a3f.png"></a>
+I'm a Project Manager with a Computer Engineering degree (AI specialization) and an MBA. I lead software development teams, and in my own time I build projects to keep learning. I'm most interested in **AI**, **business intelligence** and **project & product management**.
 
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CasillasAlba)](https://github.com/CasillasAlba/github-readme-stats) -->
-<!-- <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=CasillasAlba&theme=midnight-purple&langs_count=10&layout=compact"> -->
-<!-- <img src = "https://github-readme-stats-ruby-one.vercel.app/api/top-langs/?username=CasillasAlba&theme=midnight-purple&langs_count=10&layout=compact"> -->
-  
-<!-- [![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats) -->
+<a href="https://www.linkedin.com/in/alba-casillas-rodr%C3%ADguez-1581011bb/"><img src="assets/linkedin.svg" alt="LinkedIn" height="28"></a>
+<a href="mailto:albacasillasr@gmail.com"><img src="assets/email.svg" alt="Email" height="28"></a>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CasillasAlba&theme=tokyonight)
+**Tech stack**
 
-<!--
-**CasillasAlba/CasillasAlba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="assets/python.svg" alt="Python" height="28">
+<img src="assets/pandas.svg" alt="pandas" height="28">
+<img src="assets/scikit-learn.svg" alt="scikit-learn" height="28">
+<img src="assets/fastapi.svg" alt="FastAPI" height="28">
+<img src="assets/power-bi.svg" alt="Power BI" height="28">
+<img src="assets/plotly.svg" alt="Plotly" height="28">
+<img src="assets/jira.svg" alt="Jira" height="28">
+<img src="assets/confluence.svg" alt="Confluence" height="28">
+<img src="assets/figma.svg" alt="Figma" height="28">
