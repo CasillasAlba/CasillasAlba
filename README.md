@@ -2,17 +2,8 @@
 
 I'm a Project Manager with a Computer Engineering degree (AI specialization) and an MBA. I lead software development teams, and in my own time I build projects to keep learning. I'm most interested in **AI**, **business intelligence** and **project & product management**.
 
-<a href="https://www.linkedin.com/in/alba-casillas-rodr%C3%ADguez-1581011bb/"><img src="assets/linkedin.svg" alt="LinkedIn" height="28"></a>
-<a href="mailto:albacasillasr@gmail.com"><img src="assets/email.svg" alt="Email" height="28"></a>
+<a href="https://www.linkedin.com/in/alba-casillas-rodr%C3%ADguez-1581011bb/"><img src="assets/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="mailto:albacasillasr@gmail.com"><img src="assets/email.svg" alt="Email" height="28"></a>
 
 **Tech stack**
 
-<img src="assets/python.svg" alt="Python" height="28">
-<img src="assets/pandas.svg" alt="pandas" height="28">
-<img src="assets/scikit-learn.svg" alt="scikit-learn" height="28">
-<img src="assets/fastapi.svg" alt="FastAPI" height="28">
-<img src="assets/power-bi.svg" alt="Power BI" height="28">
-<img src="assets/plotly.svg" alt="Plotly" height="28">
-<img src="assets/jira.svg" alt="Jira" height="28">
-<img src="assets/confluence.svg" alt="Confluence" height="28">
-<img src="assets/figma.svg" alt="Figma" height="28">
+<img src="assets/python.svg" alt="Python" height="28"> <img src="assets/pandas.svg" alt="pandas" height="28"> <img src="assets/scikit-learn.svg" alt="scikit-learn" height="28"> <img src="assets/fastapi.svg" alt="FastAPI" height="28"> <img src="assets/power-bi.svg" alt="Power BI" height="28"> <img src="assets/plotly.svg" alt="Plotly" height="28"> <img src="assets/jira.svg" alt="Jira" height="28"> <img src="assets/confluence.svg" alt="Confluence" height="28"> <img src="assets/figma.svg" alt="Figma" height="28">
